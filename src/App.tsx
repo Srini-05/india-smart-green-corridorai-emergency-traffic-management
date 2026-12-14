@@ -194,7 +194,7 @@ export default function App() {
     return () => window.clearInterval(timer)
   }, [])
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <Shell />
     </BrowserRouter>
   )
