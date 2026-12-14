@@ -1,0 +1,1176 @@
+# PROJECT: INDIA SMART EMERGENCY GREEN CORRIDOR & AI TRAFFIC MANAGEMENT PLATFORM
+
+## 1. PROJECT VISION
+
+Act as a world-class UI/UX designer, senior frontend architect, full-stack engineer, AI systems designer, and smart-city technology specialist.
+
+Build a premium, modern, highly animated, interactive web application named:
+
+**INDIA SMART GREEN CORRIDOR – AI-POWERED EMERGENCY TRAFFIC MANAGEMENT SYSTEM**
+
+Tagline:
+"Every Second Matters. Every Signal Makes a Difference."
+
+This platform is based on the proposed invention, Secure AI-Based Smart Emergency Green Corridor System.
+
+The goal is to demonstrate how Indian cities can use AI, IoT, GPS, secure V2X communication, connected traffic signals, and emergency-service coordination to help ambulances and other authorized emergency vehicles travel through congested roads with minimal delays.
+
+This must NOT look like a normal admin dashboard, college project, or generic template.
+
+Build it like a premium smart-city technology platform that could be presented to:
+- Government of India.
+- Ministry of Road Transport and Highways.
+- Smart Cities Mission stakeholders.
+- State traffic police departments.
+- Municipal corporations.
+- Emergency medical services.
+- Hospitals.
+- Technology innovation teams.
+- Corporate innovation and patent evaluation committees.
+
+The website should communicate innovation, reliability, security, intelligence, and real-world usefulness.
+
+## 2. TECHNOLOGY STACK
+
+Use the following technologies:
+
+Frontend:
+- React.js
+- Vite
+- TypeScript
+- Tailwind CSS
+- Framer Motion for animations
+- Lucide React for icons
+
+Visualization:
+- React Leaflet with OpenStreetMap for geographical visualization.
+- Recharts for analytics.
+- Custom SVG animations for traffic intersections and signal indicators.
+- CSS animations for vehicle movement and visual effects.
+
+State management:
+- React Context or Zustand.
+
+Data:
+- Structured mock JSON data for the initial demonstration.
+- Local storage for demo preferences and simulation history.
+- A service layer designed to connect to real backend APIs later.
+
+Backend-ready architecture:
+- Python FastAPI integration-ready service layer.
+- WebSocket integration-ready live event service.
+- PostgreSQL-ready data models.
+- MQTT integration-ready communication service.
+- REST API integration-ready architecture.
+
+Use environment variables for external services and API keys.
+
+Do not hardcode secret keys.
+
+IMPORTANT:
+The first version must run locally without requiring paid API keys, hardware devices, traffic authority access, or external backend infrastructure.
+
+Use simulated data where live integrations are unavailable. Clearly label simulated information.
+
+## 3. DESIGN SYSTEM AND VISUAL IDENTITY
+
+Create a premium futuristic smart-city interface.
+
+Design direction:
+- Dark navy and midnight blue backgrounds.
+- Deep charcoal panels.
+- Electric blue highlights.
+- Cyan technology accents.
+- Emerald green for active green corridors.
+- Red for emergency alerts.
+- Amber for warnings.
+- White and soft grey typography.
+
+Visual style:
+- Modern command-centre interface.
+- Premium glassmorphism.
+- Subtle background gradients.
+- Clean grid systems.
+- Rounded cards.
+- Fine borders.
+- Soft shadows.
+- Beautiful typography.
+- Animated charts.
+- Smooth transitions.
+- Interactive map elements.
+- Professional data visualization.
+
+Avoid:
+- Excessive neon.
+- Too many glowing effects.
+- Overcrowded dashboards.
+- Tiny text.
+- Unnecessary animations.
+- Generic Bootstrap dashboard styling.
+- Excessive gradients.
+
+Use a consistent design system across all pages.
+
+Make everything responsive for:
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Use Indian English conventions, Indian city names, Indian road terminology, kilometres, km/h, IST, and Indian numbering formats.
+
+## 4. WEBSITE INFORMATION ARCHITECTURE
+
+Create the following main pages:
+
+1. Public Landing Page
+2. Live Traffic Command Centre
+3. Emergency Vehicle Dashboard
+4. AI Green Corridor Management
+5. Interactive City Traffic Map
+6. Traffic Signal Management
+7. Police Operations Dashboard
+8. Hospital Emergency Dashboard
+9. Connected Vehicle Alerts
+10. AI Traffic Intelligence
+11. Signal Health Monitoring
+12. Cybersecurity and Authentication Centre
+13. Online / Offline Communication Monitoring
+14. Analytics and Reports
+15. System Architecture
+16. About the Innovation
+
+Create a professional sidebar and top navigation.
+
+The sidebar should have expandable sections and active navigation indicators.
+
+The header should include:
+- Platform logo.
+- City selector.
+- Current date and IST clock.
+- System status.
+- Online/offline communication indicator.
+- Notification centre.
+- User profile.
+- Demo mode indicator.
+
+## 5. PUBLIC LANDING PAGE
+
+Create a cinematic, visually impressive homepage.
+
+Hero section:
+
+Headline:
+"Clearing the Way for Every Life-Saving Journey."
+
+Supporting text:
+"An AI-powered emergency traffic coordination platform designed to create secure, intelligent green corridors across Indian cities."
+
+Primary buttons:
+- Launch Command Centre.
+- Explore How It Works.
+
+Hero visual:
+
+Create an animated 3D-style Indian city road environment.
+
+Show:
+- Ambulance moving on a multi-lane Indian road.
+- Multiple traffic intersections.
+- Red traffic signals transitioning to green.
+- Connected vehicles receiving emergency alerts.
+- Hospital destination marker.
+- Animated route connecting the ambulance and hospital.
+- AI-generated route visualization.
+- Moving road traffic.
+
+Include floating information cards:
+- Emergency Vehicle Detected.
+- AI Route Prediction Active.
+- 4 Intersections Coordinated.
+- Secure Authentication Verified.
+- Hospital ETA Updated.
+
+Use Framer Motion and CSS/SVG animations.
+
+Create smooth scrolling sections.
+
+### Homepage sections
+
+A. The Problem
+
+Explain:
+- Emergency traffic congestion.
+- Independent traffic signals.
+- Lack of multi-intersection coordination.
+- Limited police availability.
+- No advance driver notification.
+- Internet dependency.
+- Security vulnerabilities.
+
+B. Our Innovation
+
+Explain how the platform:
+- Detects authorized emergency vehicles.
+- Predicts routes.
+- Coordinates traffic signals.
+- Notifies police.
+- Notifies hospitals.
+- Alerts connected vehicles.
+- Restores normal signal operations.
+
+C. How It Works
+
+Show an animated eight-step workflow:
+
+1. Emergency dispatch.
+2. Ambulance selects hospital and priority.
+3. Secure GPS/V2X message broadcast.
+4. AI predicts route and ETA.
+5. Authentication verification.
+6. Traffic signals prepare green corridor.
+7. Police, drivers and hospitals receive alerts.
+8. Signals restore normal operations after passage.
+
+D. Key Technologies
+
+Show animated technology cards:
+- Artificial Intelligence.
+- Internet of Things.
+- GPS.
+- 5G.
+- C-V2X.
+- DSRC.
+- MQTT.
+- Digital Certificates.
+- Hardware Security Module.
+- Edge Computing.
+
+E. Impact and Benefits
+
+Show measurable demonstration metrics, explicitly labelled as simulated:
+- Emergency response coordination.
+- Signal preparation time.
+- Route coverage.
+- Number of coordinated intersections.
+- Communication availability.
+
+Do not present simulated improvements as verified real-world outcomes.
+
+F. Future Possibilities
+
+Show:
+- Fire engine prioritization.
+- Police vehicle prioritization.
+- Drone-assisted traffic monitoring.
+- Toll plaza integration.
+- Railway crossing coordination.
+- Emergency lane lighting.
+- AI congestion prediction.
+
+G. Footer
+
+Include project name, technology overview, contact placeholder, documentation and disclaimer.
+
+## 6. LIVE COMMAND CENTRE – MOST IMPORTANT MODULE
+
+This should be the main attraction of the website.
+
+Create a premium full-screen smart-city operations dashboard.
+
+Layout:
+
+LEFT SIDEBAR:
+- Overview.
+- Emergency Vehicles.
+- Live Map.
+- Green Corridors.
+- Traffic Signals.
+- Police.
+- Hospitals.
+- Connected Vehicles.
+- AI Intelligence.
+- Signal Health.
+- Security.
+- Reports.
+
+MAIN DASHBOARD:
+
+Top metric cards:
+- Active Emergency Vehicles.
+- Active Green Corridors.
+- Coordinated Intersections.
+- Signals Online.
+- Pending Alerts.
+- Communication Status.
+
+Each card should have:
+- Animated number counters.
+- Appropriate icons.
+- Status indicators.
+- Subtle hover effects.
+
+CENTRAL MAP:
+
+Create a large interactive map using React Leaflet and OpenStreetMap.
+
+Default city: Chennai, Tamil Nadu, India.
+
+Use realistic demonstration locations and a clearly labelled simulated road network.
+
+Display:
+- Ambulance markers.
+- Hospitals.
+- Police stations.
+- Traffic intersections.
+- Signal status.
+- Congestion areas.
+- Emergency routes.
+- Green corridors.
+
+Map interactions:
+- Zoom.
+- Pan.
+- Select markers.
+- Show information popups.
+- Select emergency vehicles.
+- Display routes.
+- Highlight upcoming intersections.
+- Display traffic congestion.
+
+Use different marker designs for each entity.
+
+Ambulance: Red/white emergency icon.
+
+Hospital: Medical cross.
+
+Police: Police shield.
+
+Traffic signal: Small traffic-light marker.
+
+Active corridor: Animated green route line.
+
+Congestion: Amber/red overlay.
+
+If map tiles are unavailable, provide a polished SVG-based schematic map as a fallback.
+
+RIGHT PANEL:
+
+Create a live operations panel:
+- Latest emergency events.
+- AI decisions.
+- Signal updates.
+- Police acknowledgements.
+- Hospital notifications.
+- Security verification events.
+
+BOTTOM PANEL:
+
+Show an animated event timeline with:
+- Ambulance detected.
+- Request authenticated.
+- Route predicted.
+- Signal preparation.
+- Green corridor activated.
+- Vehicle approaching.
+- Vehicle passed.
+- Signal restored.
+
+All dashboard values should update during the demo simulation.
+
+## 7. EMERGENCY VEHICLE MANAGEMENT
+
+Create an emergency vehicle management module.
+
+Show a table and card view containing:
+- Ambulance ID.
+- Registration number.
+- Vehicle status.
+- Current location.
+- GPS coordinates.
+- Speed.
+- Direction.
+- Destination hospital.
+- Emergency priority.
+- Estimated arrival time.
+- Communication status.
+- Authentication status.
+
+Include filters:
+- All vehicles.
+- Active.
+- In transit.
+- Emergency.
+- Completed.
+- Offline.
+
+Create an Add Emergency Vehicle interface.
+
+Include a detailed vehicle profile page.
+
+Add a button:
+"Start Emergency Simulation"
+
+On activation:
+- Select an ambulance.
+- Select an incident location.
+- Select a destination hospital.
+- Select an emergency priority.
+- Start the simulation.
+
+The ambulance should appear on the map and start moving.
+
+## 8. AI GREEN CORRIDOR MANAGEMENT
+
+This is the core innovation.
+
+Build an interactive green corridor management module.
+
+Display:
+- Emergency vehicle location.
+- Predicted route.
+- Upcoming intersections.
+- Traffic congestion.
+- Signal phase.
+- Signal preparation status.
+- Estimated ambulance arrival at each junction.
+
+Example Chennai demonstration route:
+
+Incident Location → Hospital Destination.
+
+The user must be able to select a route and run a simulation.
+
+When activated:
+
+1. Detect the ambulance.
+2. Validate the emergency request.
+3. Calculate a route.
+4. Predict traffic conditions.
+5. Identify required intersections.
+6. Authenticate the vehicle.
+7. Prepare upcoming traffic signals.
+8. Activate the green corridor in the simulation.
+9. Notify police.
+10. Notify the hospital.
+11. Alert connected vehicles.
+12. Track ambulance movement.
+13. Restore each intersection to normal operation after the ambulance passes.
+
+Visual requirements:
+
+Show a sequence of traffic intersections.
+
+Each intersection should have:
+- Red signal.
+- Yellow signal.
+- Green signal.
+- Signal ID.
+- Current phase.
+- Ambulance ETA.
+- Authentication status.
+
+When the ambulance approaches:
+- Upcoming signals should transition to green in the simulated scenario.
+- Green route should animate.
+- Passed signals should restore their normal traffic cycle.
+- Display the ambulance's movement.
+- Show the next junction preparing.
+
+Create a beautiful visual representation of a continuous green corridor.
+
+Include Pause, Resume, Restart and Stop Simulation controls.
+
+Never activate real-world traffic signals from the demonstration website.
+
+## 9. INTERACTIVE TRAFFIC SIGNAL MANAGEMENT
+
+Create a dedicated traffic signal dashboard.
+
+Display a grid of signal cards.
+
+Each signal card includes:
+- Signal ID.
+- Junction name.
+- Location.
+- Current phase.
+- Remaining phase time.
+- Traffic density.
+- Connected status.
+- Power status.
+- Health status.
+- Emergency priority status.
+
+Allow authorized demo users to simulate:
+- Normal signal cycle.
+- Emergency green priority.
+- Signal failure.
+- Power failure.
+- Heavy congestion.
+- Signal restoration.
+
+Create a signal details view with:
+- Signal timing chart.
+- Historical activity.
+- Emergency priority history.
+- Fault history.
+- Communication status.
+
+Include an adaptive signal timing simulation based on traffic density.
+
+## 10. AI TRAFFIC INTELLIGENCE
+
+Create a dedicated AI intelligence dashboard.
+
+Modules:
+
+A. Route Prediction
+
+Display:
+- Origin.
+- Destination.
+- Alternative routes.
+- Estimated travel time.
+- Distance.
+- Congestion level.
+- Selected route.
+
+B. Congestion Detection
+
+Show traffic density using:
+- Low.
+- Moderate.
+- High.
+- Critical.
+
+C. ETA Calculation
+
+Show a live simulated ETA for the ambulance.
+
+D. Dynamic Rerouting
+
+If a road becomes congested or blocked, demonstrate an alternative route.
+
+E. Emergency Prioritization
+
+Prioritize requests based on configurable emergency priority.
+
+F. Multi-Intersection Signal Optimization
+
+Display the sequence of intersections and their estimated preparation times.
+
+G. AI Decision Explanation
+
+Every simulated AI decision should include:
+- What was detected?
+- What information was considered?
+- What decision was made?
+- Why was it made?
+- What is the next action?
+
+Do not claim to run a real machine-learning model if the application is using rule-based simulation.
+
+## 11. POLICE OPERATIONS DASHBOARD
+
+Build a dedicated police dashboard.
+
+Display:
+- Active emergency requests.
+- Ambulance location.
+- Predicted route.
+- Upcoming intersections.
+- Traffic congestion.
+- Estimated arrival.
+- Acknowledgement status.
+
+Show notifications such as:
+
+"Emergency ambulance approaching Junction C-104. Estimated arrival: 45 seconds. Please facilitate safe traffic movement."
+
+Include:
+- Acknowledge alert.
+- View route.
+- Mark assistance required.
+- Report road obstruction.
+
+Create an interactive alert timeline.
+
+## 12. HOSPITAL EMERGENCY DASHBOARD
+
+Build a hospital coordination interface.
+
+Show:
+- Incoming ambulance.
+- Ambulance ID.
+- Patient emergency priority.
+- Estimated arrival time.
+- Route status.
+- Hospital destination.
+- Notification status.
+
+Create a hospital readiness panel with simulated:
+- Emergency department status.
+- Emergency team readiness.
+- Ambulance arrival queue.
+- Case notification status.
+
+Use privacy-conscious demonstration data. Never display real patient information.
+
+## 13. CONNECTED VEHICLE ALERTS
+
+Build a connected vehicle notification module.
+
+Demonstrate how nearby connected cars and bikes receive an emergency alert.
+
+Example notification:
+
+"EMERGENCY VEHICLE APPROACHING"
+
+"An authorized ambulance is approaching from behind. Please move safely to the left where possible and follow traffic rules."
+
+Show:
+- Nearby vehicle ID.
+- Approximate distance.
+- Emergency vehicle direction.
+- Alert status.
+- Message delivery status.
+
+Animate the alert appearing on a simulated connected vehicle dashboard.
+
+Do not encourage unsafe lane changes or violations of traffic regulations.
+
+## 14. CYBERSECURITY AND AUTHENTICATION CENTRE
+
+Security is a critical component of the invention.
+
+Create a premium cybersecurity dashboard.
+
+Show authentication layers:
+
+1. Digital Certificate Verification.
+2. Digital Signature Verification.
+3. Rolling Authentication Code.
+4. Challenge-Response Authentication.
+5. GPS Plausibility Validation.
+6. Optional Camera Verification.
+7. Tamper Detection.
+
+Show a visual authentication flow:
+
+Ambulance → Secure Communication → Traffic Signal Verification → Authentication Result → Signal Priority Decision.
+
+Include:
+- Authenticated requests.
+- Rejected requests.
+- Invalid certificates.
+- Replay detection events.
+- GPS validation failures.
+- Tamper alerts.
+- HSM status.
+- Security event timeline.
+
+Create an animated verification process.
+
+For demonstration purposes, use mock authentication results. Do not claim that production cryptographic verification is implemented unless it actually is.
+
+Never expose private keys, passwords, certificates or secret credentials in the frontend.
+
+## 15. ONLINE AND OFFLINE COMMUNICATION
+
+Create a communication architecture dashboard.
+
+ONLINE MODE:
+
+Ambulance → AI Cloud Platform → Traffic Signals → Police → Hospital → Connected Vehicles.
+
+OFFLINE MODE:
+
+Ambulance → Direct Secure V2X → Traffic Signal → Next Signal → Police → Nearby Vehicles.
+
+Show two visual communication flows.
+
+Add an interactive toggle:
+
+ONLINE MODE / OFFLINE MODE.
+
+When switching modes:
+- Update communication status.
+- Animate the architecture flow.
+- Show which services are available.
+- Display communication events.
+- Demonstrate fallback behaviour.
+
+The purpose is to illustrate that emergency corridor operations can continue through direct communication when internet connectivity is unavailable, subject to compatible deployed infrastructure.
+
+## 16. AUTOMATIC SIGNAL HEALTH MONITORING
+
+This module represents the additional signal monitoring concept in the technical document.
+
+Build a dedicated traffic infrastructure health dashboard.
+
+Monitor simulated:
+- Junction cameras.
+- Power supply.
+- Backup power.
+- Rain/weather sensors.
+- Network connectivity.
+- Traffic signal controllers.
+- Communication gateways.
+
+Create fault scenarios:
+
+1. Signal power failure.
+2. Camera malfunction.
+3. Network failure.
+4. Heavy rain.
+5. Controller malfunction.
+6. Communication interruption.
+
+When a fault is detected:
+- Generate an alert.
+- Display the affected junction.
+- Identify the fault category.
+- Create a maintenance ticket.
+- Notify the control room.
+- Update the fault status.
+
+Add an adaptive signal timing demonstration based on traffic volume and available sensor information.
+
+Show:
+- Current timing.
+- Suggested timing.
+- Traffic density.
+- Reason for adjustment.
+- Before/after comparison.
+
+## 17. ANALYTICS AND REPORTING
+
+Create a detailed analytics page.
+
+Charts:
+- Emergency requests by day.
+- Emergency requests by city.
+- Average simulated response time.
+- Number of coordinated intersections.
+- Signal uptime.
+- Traffic congestion trends.
+- Communication availability.
+- Authentication success/failure.
+- Signal fault distribution.
+
+Add date filters:
+- Today.
+- Last 7 days.
+- Last 30 days.
+- Custom range.
+
+Allow CSV export of demonstration data.
+
+All metrics must clearly identify whether they are simulated or collected from a real connected system.
+
+## 18. SYSTEM ARCHITECTURE PAGE
+
+Create a beautiful technical architecture visualization.
+
+Organize the architecture into layers:
+
+Layer 1: Emergency Vehicle Hardware
+- GPS.
+- Secure communication module.
+- HSM.
+- 5G/V2X radio.
+- Backup battery.
+
+Layer 2: Communication Layer
+- MQTT.
+- WebSocket.
+- HTTPS.
+- C-V2X.
+- DSRC.
+
+Layer 3: Backend Services
+- AI API service.
+- Vehicle/event API.
+- Signal control service.
+- Notification service.
+
+Layer 4: AI/ML Layer
+- Route prediction.
+- Congestion model.
+- ETA calculation.
+- Signal optimization.
+- Dynamic rerouting.
+
+Layer 5: Data Layer
+- PostgreSQL.
+- MongoDB.
+
+Layer 6: Security
+- Digital certificates.
+- HSM.
+- Digital signatures.
+- Authentication.
+- GPS validation.
+- Tamper detection.
+
+Layer 7: User Applications
+- Ambulance application.
+- Police application.
+- Driver application.
+- Hospital dashboard.
+- Traffic control room.
+
+Use interactive architecture cards and animated connecting lines.
+
+Allow users to click a component to view its description.
+
+## 19. ABOUT THE INNOVATION
+
+Create a professional innovation page.
+
+Project title:
+Secure AI-Based Smart Emergency Green Corridor System.
+
+Explain:
+- Problem statement.
+- Existing solution limitations.
+- Proposed invention.
+- Technical differentiation.
+- System workflow.
+- Security architecture.
+- Online/offline communication.
+- Deployment opportunities.
+- Future enhancements.
+
+Show the complete workflow and architecture.
+
+Mention that the platform is a demonstration of a proposed invention, not an already deployed government traffic infrastructure system.
+
+## 20. ANIMATION REQUIREMENTS
+
+Animation quality is extremely important.
+
+Use Framer Motion for:
+- Page transitions.
+- Dashboard card entrance.
+- Modal transitions.
+- Sidebar transitions.
+- Number counters.
+- Notification animations.
+- Tab switching.
+- Expand/collapse sections.
+
+Use SVG and CSS for:
+- Ambulance movement.
+- Animated green corridor.
+- Traffic light transitions.
+- GPS tracking pulse.
+- Communication signal waves.
+- Network connections.
+- Route drawing.
+- Junction activity.
+
+Use smooth animation rather than excessive effects.
+
+The website should feel alive, but remain fast and professional.
+
+Respect reduced-motion accessibility preferences.
+
+## 21. GLOBAL DEMO SIMULATION ENGINE
+
+Create a central simulation engine that controls the entire website.
+
+It should manage:
+- Ambulance movement.
+- GPS coordinates.
+- Vehicle speed.
+- Emergency priority.
+- Route progress.
+- Signal states.
+- Traffic density.
+- ETA.
+- Police notifications.
+- Hospital notifications.
+- Connected vehicle alerts.
+- Authentication results.
+- Communication status.
+- Signal health.
+- Event history.
+
+Use a single shared state so that changes are consistent across every dashboard.
+
+Provide simulation controls:
+- Start.
+- Pause.
+- Resume.
+- Restart.
+- Stop.
+- Reset Demo Data.
+
+When the simulation starts, all connected dashboards must update together.
+
+Example scenario:
+
+An ambulance starts from an incident location in Chennai and travels towards a selected hospital.
+
+The AI simulation predicts a route through four intersections.
+
+The system authenticates the emergency vehicle.
+
+Four upcoming traffic signals prepare the green corridor.
+
+Police receive advance notifications.
+
+Nearby connected vehicles receive alerts.
+
+The hospital receives the estimated arrival time.
+
+The ambulance moves across the map.
+
+Each traffic signal returns to its normal operating state after the ambulance passes.
+
+The simulation finishes when the ambulance reaches the hospital.
+
+Make the scenario repeatable.
+
+## 22. PROJECT STRUCTURE
+
+Organize the code professionally.
+
+Suggested structure:
+
+src/
+  assets/
+  components/
+    layout/
+    navigation/
+    cards/
+    charts/
+    maps/
+    signals/
+    vehicles/
+    notifications/
+    animations/
+    ui/
+  pages/
+    LandingPage/
+    CommandCentre/
+    EmergencyVehicles/
+    GreenCorridors/
+    TrafficSignals/
+    PoliceDashboard/
+    HospitalDashboard/
+    ConnectedVehicles/
+    AIIntelligence/
+    SignalHealth/
+    SecurityCentre/
+    Communication/
+    Analytics/
+    Architecture/
+    About/
+  services/
+    api/
+    simulation/
+    websocket/
+    communication/
+    authentication/
+  store/
+  hooks/
+  data/
+  types/
+  utils/
+  styles/
+
+Use reusable components.
+
+Keep business logic separate from presentation.
+
+Use TypeScript interfaces for all important entities.
+
+Implement proper error boundaries and loading states.
+
+## 23. SAMPLE DEMONSTRATION DATA
+
+Create realistic fictional demonstration data for Chennai.
+
+Example locations:
+- T. Nagar.
+- Guindy.
+- Adyar.
+- Anna Salai.
+- Velachery.
+- OMR.
+- Tambaram.
+- Chennai Central.
+
+Use clearly identified demonstration ambulance IDs:
+- AMB-001.
+- AMB-002.
+- AMB-003.
+
+Example traffic signal IDs:
+- CHN-101.
+- CHN-102.
+- CHN-103.
+- CHN-104.
+
+Example hospitals:
+- Government General Hospital.
+- Rajiv Gandhi Government General Hospital.
+- Government Kilpauk Medical College Hospital.
+- Government Multi Super Speciality Hospital, Omandurar.
+
+Use actual geographical coordinates only when verified. Otherwise use schematic demonstration locations and label them accordingly.
+
+Do not imply that any named institution is connected to this prototype.
+
+## 24. IMPORTANT USER EXPERIENCE REQUIREMENTS
+
+The application must have:
+- Fully working navigation.
+- Working sidebar.
+- Working buttons.
+- Working dropdowns.
+- Working search.
+- Working filters.
+- Working charts.
+- Working modal dialogs.
+- Working simulation.
+- Working map interactions.
+- Working notification centre.
+- Working page transitions.
+- Responsive design.
+- Consistent data across modules.
+
+No dead buttons.
+
+No placeholder pages.
+
+No broken navigation.
+
+No empty cards.
+
+No fake claims about real integrations.
+
+Use tooltips to explain complex technical concepts.
+
+Include useful empty states, error messages and success messages.
+
+## 25. PERFORMANCE AND QUALITY
+
+Optimize for:
+- Fast initial loading.
+- Lazy-loaded pages.
+- Reusable components.
+- Minimal unnecessary rerenders.
+- Optimized animations.
+- Responsive images.
+- Accessible controls.
+- Keyboard navigation.
+- Proper colour contrast.
+
+Do not sacrifice readability for futuristic styling.
+
+Use a professional visual hierarchy.
+
+## 26. DEVELOPMENT PHASES
+
+Develop in the following sequence.
+
+PHASE 1 – FOUNDATION
+- Project setup.
+- Design system.
+- Routing.
+- Sidebar.
+- Header.
+- Landing page.
+- Responsive layout.
+
+PHASE 2 – COMMAND CENTRE
+- Dashboard cards.
+- Interactive Chennai map.
+- Traffic signal markers.
+- Ambulance markers.
+- Event timeline.
+- Notification panel.
+
+PHASE 3 – CORE INNOVATION
+- Emergency vehicle management.
+- AI route prediction simulation.
+- Multi-intersection green corridor.
+- Signal management.
+- Shared simulation engine.
+
+PHASE 4 – COORDINATION
+- Police dashboard.
+- Hospital dashboard.
+- Connected vehicle notifications.
+- Online/offline communication.
+
+PHASE 5 – INTELLIGENCE AND SECURITY
+- AI traffic intelligence.
+- Cybersecurity centre.
+- Authentication simulation.
+- Signal health monitoring.
+- Adaptive signal timing.
+
+PHASE 6 – ANALYTICS AND PRESENTATION
+- Analytics.
+- Architecture visualization.
+- About the innovation.
+- Reports.
+- Final responsive optimization.
+
+## 27. FINAL DELIVERY REQUIREMENTS
+
+Do not simply create a homepage and stop.
+
+Build the complete working website.
+
+Start by inspecting the existing VS Code project directory. Preserve useful existing files and do not overwrite working code unnecessarily.
+
+Before implementation:
+1. Create a development plan.
+2. Define the component architecture.
+3. Define the data models.
+4. Define the shared simulation state.
+5. Define the routing structure.
+6. Define the design system.
+
+Then implement each phase.
+
+After implementation:
+- Run the application.
+- Fix TypeScript errors.
+- Fix build errors.
+- Fix broken routes.
+- Test all navigation.
+- Test the simulation from start to finish.
+- Test every major button.
+- Test mobile responsiveness.
+- Check the browser console.
+- Ensure all pages work.
+
+Provide:
+- Complete source code.
+- README.md.
+- Installation instructions.
+- Environment variable example.
+- Demo instructions.
+- Architecture documentation.
+- Future backend integration guide.
+
+Commands should be:
+
+npm install
+npm run dev
+
+The final application should look and feel like a professional smart-city emergency operations platform suitable for a high-level innovation demonstration.
+
+**FINAL DESIGN GOAL:**
+
+When someone opens this website, they should immediately understand the invention, see an ambulance moving through a coordinated green corridor, understand how AI predicts the route, observe multiple traffic signals responding, see police and hospital coordination, and understand how cybersecurity protects the system.
+
+Make the experience visually impressive, technically organized, interactive, realistic, and presentation-ready.
+
+Do not compromise on design quality, animation quality, functionality, or architecture.
